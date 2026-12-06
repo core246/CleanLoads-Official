@@ -21,7 +21,7 @@
 ## 🛡️ проверка безопасности
 мы загрузили файл на Virustotal онлайн-сервис и результаты следующие: 
 
-<img width="1265" height="882" alt="image" src="https://github.com/user-attachments/assets/ada134d8-1034-4110-880d-b4e9737f3481" />
+<img width="1000" height="696" alt="download" src="https://github.com/user-attachments/assets/72e872be-ec0a-42a6-8f97-3b738438a8d8" />
 
 > **Примечание:** Поскольку у файла нет платной цифровой подписи издателя, Windows SmartScreen или антивирус могут показать стандартное предупреждение при первом запуске неподписанного `.exe`. Вы всегда можете проверить код самостоятельно и скомпилировать проект в Visual Studio.
 
